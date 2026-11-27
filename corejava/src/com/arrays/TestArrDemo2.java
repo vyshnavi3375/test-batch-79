@@ -3,7 +3,7 @@ package com.arrays;
 public class TestArrDemo2 {
 
 	public static void main(String[] args) {
-	String[] names = new String[6];
+	String[] names = new String[60];
 	names[0] = "sahith";
 	names[1] = "vyshnavi";
 	names[2] = "rohith";

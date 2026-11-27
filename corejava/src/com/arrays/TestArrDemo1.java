@@ -16,9 +16,17 @@ public class TestArrDemo1 {
 		ages[8] = 22;
 		ages[9] = 23;
 
+		
+		
+		//representation using for loop
 		for (int i = 0; i < ages.length; i++) {
 			System.out.println(ages[i]);
-
+			}
+		
+		//representing using for each
+		System.out.println("all students ages : ");
+		for(int age : ages) {
+			System.out.println(age);
 		}
 	}
 }
